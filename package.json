@@ -1,0 +1,28 @@
+{
+  "name": "md-volume-count",
+  "version": "0.1.0",
+  "description": "Markdown原稿の本文文字数・図の数・コードブロック・表を集計するCLIツール",
+  "license": "MIT",
+  "author": "rkobuki",
+  "type": "commonjs",
+  "bin": {
+    "md-volume-count": "dist/cli.js"
+  },
+  "main": "dist/counter.js",
+  "types": "dist/counter.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/*.test.js",
+    "start": "node dist/cli.js"
+  },
+  "files": [
+    "dist/cli.js",
+    "dist/cli.d.ts",
+    "dist/counter.js",
+    "dist/counter.d.ts"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
